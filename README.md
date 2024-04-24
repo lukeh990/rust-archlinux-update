@@ -1,3 +1,3 @@
-# rust-archlinux-update
+# Rust Arch Linux Updater
 
-A program that automates the arch update process with cleanup and autoremoval
+A program that automates the arch update process with cleanup and auto removal
