@@ -13,10 +13,10 @@
 
 use colored::{ColoredString, Colorize};
 
-use apis::pacman;
+use wrappers::pacman;
 
-mod apis;
 mod shell_commands;
+mod wrappers;
 
 fn main() {
     println!("{}", copyright_notice());
@@ -46,6 +46,12 @@ fn main() {
     if result.is_empty() {
         println!("No Orphaned Packages Found.")
     } else if let Err(e) = pacman::remove_unused(result) {
+        error_println(e.to_string());
+        return;
+    }
+
+    notice_println("Clearing Cache");
+    if let Err(e) = pacman::clean_cache() {
         error_println(e.to_string());
         return;
     }
