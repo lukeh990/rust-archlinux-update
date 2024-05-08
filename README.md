@@ -28,12 +28,14 @@ Steps:
 
 ## Usage
 
+```
 rust-archlinux-updater [OPTIONS]
 
 Options:
 -h, --help | Show this help message
 -u | preform a regular update
 -p | Use paru to update the AUR packages on your system
+```
 
 ## Issue Reporting
 
