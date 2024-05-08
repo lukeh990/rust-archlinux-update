@@ -2,27 +2,42 @@
 
 A program that automates the arch update process with cleanup and auto removal.
 
-***Currently, a WIP. USE AT OWN RISK***
-
 ## Setup
 
-The current state requires that you build it yourself. The most up-to-date version will be on the development branch.
+Download the binary from the releases tab. The pre-compiled binary works on x86_64 only.
 
-Just run `cargo build --release` and copy the executable from `./target/release/rust-archlinux-update` to wherever you
-need it.
+Recommended Installation:
 
-Distribution on pre-built binaries, cargo, etc. is in the works.
+1. Place the binary in the `~/local/bin` folder
+2. Run `chmod +x` on the binary
+3. Add `/home/<USER>/local/bin` to your PATH variable
+
+This installation allows it to be run anywhere on your system.
+
+If you need a different target please see the next section on compilation.
+
+## Compilation
+
+It's simple.
+
+Steps:
+
+1. Download the source code. (git clone or release tarball)
+2. Ensure that rustup is up-to-date and has the correct toolchain installed and selected.
+3. Run `cargo build --release` and find the binary at `./target/release/rust-archlinux-update`
 
 ## Usage
 
-The default behavior of the command is to use pacman to run a package update, auto-removal, and cache clear in that
-order.
+rust-archlinux-updater [OPTIONS]
 
-In the future the command will support AUR helpers like paru and those will need to be activated with a flag.
+Options:
+-h, --help | Show this help message
+-u | preform a regular update
+-p | Use paru to update the AUR packages on your system
 
 ## Issue Reporting
 
-I don't allow random sign-ups on my gitea instance. Please email me at [luke@lukeh990.io](mailto:luke@lukeh990.io).
+I don't allow random sign-ups on my gitea instance. Please email me at <luke@lukeh990.io>.
 
 If you have any suggestions for how to better handle issue reporting please email me.
 
