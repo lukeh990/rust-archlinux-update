@@ -1,5 +1,7 @@
 # Rust Arch Linux Updater
 
+| [Official Repo](https://git.lukeh990.io/luke/rust-archlinux-update) | [GitHub Mirror](https://github.com/lukeh990/rust-archlinux-update) |
+
 A program that automates the arch update process with cleanup and auto removal.
 
 ## Setup
