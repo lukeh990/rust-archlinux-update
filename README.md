@@ -1,6 +1,6 @@
 # Rust Arch Linux Updater
 
-| [Official Repo](https://git.lukeh990.io/luke/rust-archlinux-update) | [GitHub Mirror](https://github.com/lukeh990/rust-archlinux-update) |
+| [Official Repo](https://code.lukeh990.dev/luke/rust-archlinux-update) | [GitHub Mirror](https://github.com/lukeh990/rust-archlinux-update) |
 
 A program that automates the arch update process with cleanup and auto removal.
 
@@ -30,7 +30,7 @@ Steps:
 
 ## Usage
 
-```
+```txt
 rust-archlinux-updater [OPTIONS]
 
 Options:
@@ -41,7 +41,7 @@ Options:
 
 ## Issue Reporting
 
-I don't allow random sign-ups on my gitea instance. Please email me at <luke@lukeh990.io>.
+I don't allow random sign-ups on my gitea instance. Please email me at <luke@lukeh990.net>.
 
 If you have any suggestions for how to better handle issue reporting please email me.
 

@@ -173,7 +173,7 @@ fn update(paru: bool) {
 }
 
 fn copyright_notice() -> ColoredString {
-    "Rust Arch Linux Updater Copyright (C) 2024 Luke Harding <luke@lukeh990.io>\
+    "Rust Arch Linux Updater Copyright (C) 2024 Luke Harding <luke@lukeh990.net>\
     \nThis program comes with ABSOLUTELY NO WARRANTY\
     \nThis is free software, and you are welcome to redistribute it under certain conditions\n"
         .italic()
